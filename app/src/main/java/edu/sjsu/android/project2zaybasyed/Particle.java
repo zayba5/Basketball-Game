@@ -1,7 +1,7 @@
 package edu.sjsu.android.project2zaybasyed;
 
 public class Particle {
-    private static final float COR = 0.9f;
+    private static final float COR = 0.7f;
     private float mVelX;
     private float mVelY;
     // mPosX and mPosY are used to position the ball
@@ -16,7 +16,7 @@ public class Particle {
      */
     public void updatePosition(float x, float y, long timestamp) {
 // change the divisor to change the speed of the ball
-        float dt = (System.nanoTime() - timestamp) / 150000000.0f;
+        float dt = (System.nanoTime() - timestamp) / 120000000.0f;
         mVelX += -x * dt;
         mVelY += -y * dt;
         mPosX += mVelX * dt;
